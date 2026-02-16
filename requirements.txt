@@ -1,0 +1,10 @@
+  fastapi
+  sqlalchemy 
+  aiomysql 
+  pydantic 
+  pydantic-settings 
+  redis[hiredis] 
+  edge-tts 
+  cryptography
+  streamlit 
+  requests
